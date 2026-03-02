@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LegalAI - AI for Law Firms</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%); }
+    .gradient-text { background: linear-gradient(135deg, #60a5fa, #3b82f6, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .card-glow { box-shadow: 0 0 40px rgba(96, 165, 250, 0.15); }
+    .feature-card { transition: all 0.3s ease; }
+    .feature-card:hover { transform: translateY(-5px); }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+  <nav class="fixed top-0 w-full z-50 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-700 rounded-xl flex items-center justify-center">
+          <i class="fas fa-gavel text-white"></i>
+        </div>
+        <span class="text-xl font-bold">LegalAI</span>
+      </div>
+      <a href="#contact" class="bg-blue-500 px-5 py-2 rounded-full font-medium hover:bg-blue-400 transition">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="gradient-bg min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-blue-500/20 px-4 py-2 rounded-full text-sm mb-8">
+        <span class="w-2 h-2 bg-blue-400 rounded-full animate-pulse"></span>
+        <span>10 AI Agents for Law Firms</span>
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">
+        Your Complete AI<br>
+        <span class="gradient-text">Legal Team</span>
+      </h1>
+      <p class="text-xl text-gray-300 mb-10">10 specialized AI agents for case intake, client communication, document drafting, and more.</p>
+      <a href="#pricing" class="bg-blue-500 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-400 transition">View Pricing</a>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">01 Case Intake Bot</h3><p class="text-gray-400">Qualifies potential clients, collects case details, schedules consultations.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">02 Document Drafting</h3><p class="text-gray-400">Generates contracts, NDAs, demand letters automatically.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">03 Deadline Tracker</h3><p class="text-gray-400">Tracks filing deadlines, sends reminders, prevents missed dates.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">04 Client Portal</h3><p class="text-gray-400">24/7 access to case status, documents, and messaging.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">05 Legal Research</h3><p class="text-gray-400">Searches case law, statutes, and precedents instantly.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">06 Billing Assistant</h3><p class="text-gray-400">Tracks time, generates invoices, follows up on payments.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">07 Deposition Prep</h3><p class="text-gray-400">Prepares witness questions, summarizes deposition transcripts.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">08 Settlement Calculator</h3><p class="text-gray-400">Estimates case values, compares similar settlements.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">09 Marketing Engine</h3><p class="text-gray-400">Attracts leads, nurtures prospects, books consultations.</p></div>
+        <div class="feature-card bg-gray-800 rounded-2xl p-6 border border-gray-700"><h3 class="text-xl font-bold mb-2">10 Compliance Monitor</h3><p class="text-gray-400">Tracks bar requirements, continuing education, filings.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="py-24 bg-gray-950">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="text-xl font-bold">Solo</h3>
+          <div class="text-4xl font-bold my-4">$249<span class="text-gray-400">/mo</span></div>
+          <ul class="space-y-2 text-gray-300 mb-6"><li>✅ Case Intake Bot</li><li>✅ Client Portal</li><li>✅ Deadline Tracker</li></ul>
+          <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Get Started</a>
+        </div>
+        <div class="bg-gradient-to-b from-blue-600 to-blue-700 rounded-2xl p-6 border-2 border-blue-400 relative card-glow">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 px-4 py-1 rounded-full text-sm font-bold">Popular</div>
+          <h3 class="text-xl font-bold">Firm</h3>
+          <div class="text-4xl font-bold my-4">$499<span class="text-blue-200">/mo</span></div>
+          <ul class="space-y-2 text-white mb-6"><li>✅ All 10 Agents</li><li>✅ Document Drafting</li><li>✅ Priority Support</li></ul>
+          <a href="#contact" class="block text-center bg-white text-blue-700 py-3 rounded-xl font-bold">Get Started</a>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="text-xl font-bold">Enterprise</h3>
+          <div class="text-4xl font-bold my-4">$999<span class="text-gray-400">/mo</span></div>
+          <ul class="space-y-2 text-gray-300 mb-6"><li>✅ Everything</li><li>✅ Multi-location</li><li>✅ Dedicated Support</li></ul>
+          <a href="#contact" class="block text-center bg-gray-700 py-3 rounded-xl font-bold">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 bg-gradient-to-r from-blue-600 to-blue-500">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Automate Your Practice</h2>
+      <a href="mailto:tigha66@gmail.com?subject=LegalAI%20Consultation" class="inline-block bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-100">Book Consultation</a>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 py-8 text-center text-gray-500">
+    <p>© 2026 LegalAI. AI for Law Firms.</p>
+  </footer>
+</body>
+</html>
